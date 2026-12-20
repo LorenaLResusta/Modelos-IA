@@ -1,0 +1,727 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "¿Qué es la inteligencia artificial?",
+   "a": "1-qué-es-la-inteligencia-artificial",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Agentes y entornos",
+   "a": "2-agentes-y-entornos",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Una historia en cinco etapas",
+   "a": "3-una-historia-en-cinco-etapas",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Campos de aplicación",
+   "a": "4-campos-de-aplicación",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Las técnicas básicas de la IA",
+   "a": "5-las-técnicas-básicas-de-la-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Nuevas formas de interacción y eficiencia operativa",
+   "a": "6-nuevas-formas-de-interacción-y-eficiencia-operativa",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "Analizar una oportunidad de IA",
+   "a": "7-analizar-una-oportunidad-de-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "7"
+  },
+  "2.1": {
+   "t": "Requisitos de un sistema de resolución de problemas",
+   "a": "1-requisitos-de-un-sistema-de-resolución-de-problemas",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Clasificar los modelos de IA",
+   "a": "2-clasificar-los-modelos-de-ia",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Búsqueda no informada",
+   "a": "3-búsqueda-no-informada",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Búsqueda informada: heurísticas y A*",
+   "a": "4-búsqueda-informada-heurísticas-y-a",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Modelos de automatización de tareas",
+   "a": "5-modelos-de-automatización-de-tareas",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Sistemas basados en reglas",
+   "a": "6-sistemas-basados-en-reglas",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Razonamiento impreciso: lógica difusa",
+   "a": "7-razonamiento-impreciso-lógica-difusa",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "7"
+  },
+  "2.8": {
+   "t": "Razonamiento con incertidumbre: probabilidad y redes bayesianas",
+   "a": "8-razonamiento-con-incertidumbre-probabilidad-y-redes-bayesianas",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "8"
+  },
+  "2.9": {
+   "t": "Elegir el modelo adecuado",
+   "a": "9-elegir-el-modelo-adecuado",
+   "p": "ud02-resolver-problemas/ud02-teoria",
+   "n": "9"
+  },
+  "3.1": {
+   "t": "Qué es el procesamiento del lenguaje natural",
+   "a": "1-qué-es-el-procesamiento-del-lenguaje-natural",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Lingüística computacional: el papel del lingüista",
+   "a": "2-lingüística-computacional-el-papel-del-lingüista",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "Trabajar en equipo: lingüistas e informáticos",
+   "a": "3-trabajar-en-equipo-lingüistas-e-informáticos",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Técnicas: reglas, estadística y redes neuronales",
+   "a": "4-técnicas-reglas-estadística-y-redes-neuronales",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "Potencial y límites",
+   "a": "5-potencial-y-límites",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Cuándo es factible aplicar PLN",
+   "a": "6-cuándo-es-factible-aplicar-pln",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "6"
+  },
+  "3.7": {
+   "t": "Un sistema de PLN para una tarea concreta",
+   "a": "7-un-sistema-de-pln-para-una-tarea-concreta",
+   "p": "ud03-lenguaje-natural/ud03-teoria",
+   "n": "7"
+  },
+  "4.1": {
+   "t": "Robots: tipos y aplicaciones",
+   "a": "1-robots-tipos-y-aplicaciones",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "Modelar un robot manipulador",
+   "a": "2-modelar-un-robot-manipulador",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Cinemática directa e inversa",
+   "a": "3-cinemática-directa-e-inversa",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "Control del movimiento",
+   "a": "4-control-del-movimiento",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Programar robots",
+   "a": "5-programar-robots",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Diseñar un sistema robotizado",
+   "a": "6-diseñar-un-sistema-robotizado",
+   "p": "ud04-robotica/ud04-teoria",
+   "n": "6"
+  },
+  "5.1": {
+   "t": "Estructura de un sistema experto",
+   "a": "1-estructura-de-un-sistema-experto",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "Construir y explicar un sistema experto",
+   "a": "2-construir-y-explicar-un-sistema-experto",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "Representar y simular un sistema dinámico",
+   "a": "3-representar-y-simular-un-sistema-dinámico",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "Cómo influyen las características del sistema",
+   "a": "4-cómo-influyen-las-características-del-sistema",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "Estrategias de control",
+   "a": "5-estrategias-de-control",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Controladores inteligentes",
+   "a": "6-controladores-inteligentes",
+   "p": "ud05-sistemas-expertos/ud05-teoria",
+   "n": "6"
+  },
+  "6.1": {
+   "t": "Riesgos y códigos éticos",
+   "a": "1-riesgos-y-códigos-éticos",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "1"
+  },
+  "6.2": {
+   "t": "Privacidad y RGPD",
+   "a": "2-privacidad-y-rgpd",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "2"
+  },
+  "6.3": {
+   "t": "El Reglamento europeo de IA",
+   "a": "3-el-reglamento-europeo-de-ia",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "3"
+  },
+  "6.4": {
+   "t": "Seguridad desde el diseño",
+   "a": "4-seguridad-desde-el-diseño",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "4"
+  },
+  "6.5": {
+   "t": "Privacidad desde el diseño",
+   "a": "5-privacidad-desde-el-diseño",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "5"
+  },
+  "6.6": {
+   "t": "Sesgos de género en IA y big data",
+   "a": "6-sesgos-de-género-en-ia-y-big-data",
+   "p": "ud06-etica-y-ley/ud06-teoria",
+   "n": "6"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Los agentes de BiciTuria",
+   "a": "práctica-11--los-agentes-de-bicituria",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.2": {
+   "t": "Mapa de aplicaciones de la IA",
+   "a": "práctica-12--mapa-de-aplicaciones-de-la-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Una técnica para cada problema",
+   "a": "práctica-13--una-técnica-para-cada-problema",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Rediseñar un proceso con IA",
+   "a": "práctica-14--rediseñar-un-proceso-con-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.P": {
+   "t": "Mapa de IA de BiciTuria",
+   "a": "tarea-del-proyecto--mapa-de-ia-de-bicituria",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "2.1": {
+   "t": "Formular los problemas de BiciTuria",
+   "a": "práctica-21--formular-los-problemas-de-bicituria",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Rutas con A*",
+   "a": "práctica-22--rutas-con-a",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Automatizar el plan de reequilibrado",
+   "a": "práctica-23--automatizar-el-plan-de-reequilibrado",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Reglas de alertas",
+   "a": "práctica-24--reglas-de-alertas",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.5": {
+   "t": "Razonar con imprecisión e incertidumbre",
+   "a": "práctica-25--razonar-con-imprecisión-e-incertidumbre",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.6": {
+   "t": "Comparar modelos",
+   "a": "práctica-26--comparar-modelos",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "2.P": {
+   "t": "El planificador de rutas y alertas",
+   "a": "tarea-del-proyecto--el-planificador-de-rutas-y-alertas",
+   "p": "ud02-resolver-problemas/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Analizar textos con spaCy",
+   "a": "práctica-31--analizar-textos-con-spacy",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Anotar un corpus en equipo",
+   "a": "práctica-32--anotar-un-corpus-en-equipo",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Extraer datos con reglas",
+   "a": "práctica-33--extraer-datos-con-reglas",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Un clasificador de quejas",
+   "a": "práctica-34--un-clasificador-de-quejas",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.5": {
+   "t": "Hasta dónde llega el PLN",
+   "a": "práctica-35--hasta-dónde-llega-el-pln",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.6": {
+   "t": "El perfil de quien investiga en PLN",
+   "a": "práctica-36--el-perfil-de-quien-investiga-en-pln",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "3.P": {
+   "t": "El analizador de quejas",
+   "a": "tarea-del-proyecto--el-analizador-de-quejas",
+   "p": "ud03-lenguaje-natural/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Robots y sus problemas",
+   "a": "práctica-41--robots-y-sus-problemas",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Cinemática directa de un brazo plano",
+   "a": "práctica-42--cinemática-directa-de-un-brazo-plano",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Cinemática inversa y alcance",
+   "a": "práctica-43--cinemática-inversa-y-alcance",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Trayectorias y control PID",
+   "a": "práctica-44--trayectorias-y-control-pid",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.5": {
+   "t": "Formas de programar un robot",
+   "a": "práctica-45--formas-de-programar-un-robot",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.6": {
+   "t": "Diseñar la célula de baterías",
+   "a": "práctica-46--diseñar-la-célula-de-baterías",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "4.P": {
+   "t": "La célula de cambio de baterías",
+   "a": "tarea-del-proyecto--la-célula-de-cambio-de-baterías",
+   "p": "ud04-robotica/ud04-practicas"
+  },
+  "5.1": {
+   "t": "Un sistema experto de diagnóstico",
+   "a": "práctica-51--un-sistema-experto-de-diagnóstico",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Ingeniería del conocimiento",
+   "a": "práctica-52--ingeniería-del-conocimiento",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Simular la carga de una batería",
+   "a": "práctica-53--simular-la-carga-de-una-batería",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Cómo influyen los parámetros",
+   "a": "práctica-54--cómo-influyen-los-parámetros",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.5": {
+   "t": "Especificar y controlar",
+   "a": "práctica-55--especificar-y-controlar",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.6": {
+   "t": "Controlador difuso frente a PID",
+   "a": "práctica-56--controlador-difuso-frente-a-pid",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "5.P": {
+   "t": "El experto en averías y la carga de baterías",
+   "a": "tarea-del-proyecto--el-experto-en-averías-y-la-carga-de-baterías",
+   "p": "ud05-sistemas-expertos/ud05-practicas"
+  },
+  "6.1": {
+   "t": "Riesgos y nivel de riesgo",
+   "a": "práctica-61--riesgos-y-nivel-de-riesgo",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  },
+  "6.2": {
+   "t": "Una evaluación de impacto",
+   "a": "práctica-62--una-evaluación-de-impacto",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  },
+  "6.3": {
+   "t": "Ataques y defensas",
+   "a": "práctica-63--ataques-y-defensas",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  },
+  "6.4": {
+   "t": "Privacidad desde el diseño",
+   "a": "práctica-64--privacidad-desde-el-diseño",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  },
+  "6.5": {
+   "t": "Auditoría de sesgo de género",
+   "a": "práctica-65--auditoría-de-sesgo-de-género",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  },
+  "6.P": {
+   "t": "Evaluación legal y ética de BiciTuria",
+   "a": "tarea-del-proyecto--evaluación-legal-y-ética-de-bicituria",
+   "p": "ud06-etica-y-ley/ud06-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1",
+   "1.2"
+  ],
+  "1.2": [
+   "1.3",
+   "1.4"
+  ],
+  "1.3": [
+   "1.5"
+  ],
+  "1.4": [
+   "1.6",
+   "1.7"
+  ],
+  "1.P": [
+   "1.7"
+  ],
+  "2.1": [
+   "2.1",
+   "2.3"
+  ],
+  "2.2": [
+   "2.2",
+   "2.4"
+  ],
+  "2.3": [
+   "2.5"
+  ],
+  "2.4": [
+   "2.6"
+  ],
+  "2.5": [
+   "2.7",
+   "2.8"
+  ],
+  "2.6": [
+   "2.2",
+   "2.9"
+  ],
+  "2.P": [
+   "2.1",
+   "2.9"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.2",
+   "3.3"
+  ],
+  "3.3": [
+   "3.4"
+  ],
+  "3.4": [
+   "3.4",
+   "3.7"
+  ],
+  "3.5": [
+   "3.5",
+   "3.6"
+  ],
+  "3.6": [
+   "3.2"
+  ],
+  "3.P": [
+   "3.1",
+   "3.7"
+  ],
+  "4.1": [
+   "4.1",
+   "4.2"
+  ],
+  "4.2": [
+   "4.2",
+   "4.3"
+  ],
+  "4.3": [
+   "4.3"
+  ],
+  "4.4": [
+   "4.4"
+  ],
+  "4.5": [
+   "4.5"
+  ],
+  "4.6": [
+   "4.6"
+  ],
+  "4.P": [
+   "4.1",
+   "4.6"
+  ],
+  "5.1": [
+   "5.1",
+   "5.2"
+  ],
+  "5.2": [
+   "5.2"
+  ],
+  "5.3": [
+   "5.3"
+  ],
+  "5.4": [
+   "5.4"
+  ],
+  "5.5": [
+   "5.5"
+  ],
+  "5.6": [
+   "5.6"
+  ],
+  "5.P": [
+   "5.1",
+   "5.6"
+  ],
+  "6.1": [
+   "6.1",
+   "6.3"
+  ],
+  "6.2": [
+   "6.2"
+  ],
+  "6.3": [
+   "6.4"
+  ],
+  "6.4": [
+   "6.5"
+  ],
+  "6.5": [
+   "6.6"
+  ],
+  "6.P": [
+   "6.1",
+   "6.6"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.2": [
+   "1.1"
+  ],
+  "1.3": [
+   "1.2"
+  ],
+  "1.4": [
+   "1.2"
+  ],
+  "1.5": [
+   "1.3"
+  ],
+  "1.6": [
+   "1.4"
+  ],
+  "1.7": [
+   "1.4",
+   "1.P"
+  ],
+  "2.1": [
+   "2.1",
+   "2.P"
+  ],
+  "2.3": [
+   "2.1"
+  ],
+  "2.2": [
+   "2.2",
+   "2.6"
+  ],
+  "2.4": [
+   "2.2"
+  ],
+  "2.5": [
+   "2.3"
+  ],
+  "2.6": [
+   "2.4"
+  ],
+  "2.7": [
+   "2.5"
+  ],
+  "2.8": [
+   "2.5"
+  ],
+  "2.9": [
+   "2.6",
+   "2.P"
+  ],
+  "3.1": [
+   "3.1",
+   "3.P"
+  ],
+  "3.2": [
+   "3.2",
+   "3.6"
+  ],
+  "3.3": [
+   "3.2"
+  ],
+  "3.4": [
+   "3.3",
+   "3.4"
+  ],
+  "3.7": [
+   "3.4",
+   "3.P"
+  ],
+  "3.5": [
+   "3.5"
+  ],
+  "3.6": [
+   "3.5"
+  ],
+  "4.1": [
+   "4.1",
+   "4.P"
+  ],
+  "4.2": [
+   "4.1",
+   "4.2"
+  ],
+  "4.3": [
+   "4.2",
+   "4.3"
+  ],
+  "4.4": [
+   "4.4"
+  ],
+  "4.5": [
+   "4.5"
+  ],
+  "4.6": [
+   "4.6",
+   "4.P"
+  ],
+  "5.1": [
+   "5.1",
+   "5.P"
+  ],
+  "5.2": [
+   "5.1",
+   "5.2"
+  ],
+  "5.3": [
+   "5.3"
+  ],
+  "5.4": [
+   "5.4"
+  ],
+  "5.5": [
+   "5.5"
+  ],
+  "5.6": [
+   "5.6",
+   "5.P"
+  ],
+  "6.1": [
+   "6.1",
+   "6.P"
+  ],
+  "6.3": [
+   "6.1"
+  ],
+  "6.2": [
+   "6.2"
+  ],
+  "6.4": [
+   "6.3"
+  ],
+  "6.5": [
+   "6.4"
+  ],
+  "6.6": [
+   "6.5",
+   "6.P"
+  ]
+ }
+}

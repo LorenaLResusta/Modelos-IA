@@ -1,0 +1,100 @@
+{
+ "paginas": {
+  "ud01-sistemas-inteligentes/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Una máquina gana al campeón del mundo de ajedrez",
+    "texto": "En mayo de 1997 el ordenador Deep Blue de IBM venció a Garri Kaspárov, campeón del mundo, en una partida a seis. No aprendía de datos como los sistemas actuales: buscaba entre unos 200 millones de posiciones por segundo y las valoraba con reglas escritas por especialistas. Es un ejemplo clásico de búsqueda con heurísticas.",
+    "fuente": "Wikipedia · Deep Blue",
+    "url": "https://es.wikipedia.org/wiki/Deep_Blue_(computadora)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un millón de dólares por mejorar las recomendaciones un 10 %",
+    "texto": "En 2006 Netflix ofreció un premio de un millón de dólares al equipo que mejorase un 10 % su sistema de recomendación. Lo ganó en 2009 el equipo BellKor's Pragmatic Chaos, pero Netflix nunca llegó a usar la solución completa: el coste de ponerla en producción no compensaba la mejora. La técnica más brillante no siempre es la más eficiente para la empresa.",
+    "fuente": "Wikipedia · Netflix Prize",
+    "url": "https://en.wikipedia.org/wiki/Netflix_Prize"
+   }
+  ],
+  "ud02-resolver-problemas/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "A* nació para un robot",
+    "texto": "El algoritmo A* lo publicaron en 1968 Peter Hart, Nils Nilsson y Bertram Raphael, del Stanford Research Institute, para que el robot Shakey planificase sus movimientos por una habitación con obstáculos. Más de medio siglo después sigue calculando rutas en navegadores y videojuegos.",
+    "fuente": "Wikipedia · Algoritmo de búsqueda A*",
+    "url": "https://es.wikipedia.org/wiki/Algoritmo_de_b%C3%BAsqueda_A*"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El metro que frena con lógica difusa",
+    "texto": "La línea Namboku del metro de Sendai (Japón), inaugurada en 1987, fue una de las primeras aplicaciones a gran escala de la lógica difusa: un sistema de Hitachi controla la aceleración y el frenado de los trenes con reglas imprecisas como las de un conductor experto. El resultado fue un viaje más suave y un menor consumo de energía.",
+    "fuente": "Wikipedia · Fuzzy control system",
+    "url": "https://en.wikipedia.org/wiki/Fuzzy_control_system"
+   }
+  ],
+  "ud03-lenguaje-natural/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Sesenta frases que prometían traducirlo todo",
+    "texto": "En enero de 1954 IBM y la Universidad de Georgetown mostraron un ordenador que traducía del ruso al inglés unas sesenta frases con 250 palabras y seis reglas gramaticales. Los autores anunciaron que la traducción automática estaría resuelta en pocos años. Hicieron falta más de seis décadas y muchísimo trabajo de lingüistas.",
+    "fuente": "Wikipedia · Georgetown–IBM experiment",
+    "url": "https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un chatbot retirado en dieciséis horas",
+    "texto": "En marzo de 2016 Microsoft lanzó en Twitter a Tay, un chatbot que aprendía de las conversaciones. Varios usuarios se organizaron para enseñarle mensajes racistas y ofensivos, y Microsoft tuvo que desconectarlo unas dieciséis horas después. Un sistema de PLN que aprende de lo que le escriben necesita filtros y supervisión.",
+    "fuente": "Wikipedia · Tay (bot)",
+    "url": "https://es.wikipedia.org/wiki/Tay_(bot)"
+   }
+  ],
+  "ud04-robotica/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La palabra robot viene del teatro",
+    "texto": "La palabra «robot» aparece por primera vez en la obra de teatro R.U.R. (Robots Universales Rossum), del escritor checo Karel Čapek, estrenada en 1921. Viene de *robota*, «trabajo forzado». Fue su hermano Josef quien le sugirió el nombre.",
+    "fuente": "Wikipedia · R.U.R.",
+    "url": "https://es.wikipedia.org/wiki/R.U.R."
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El primer robot industrial, en una cadena de coches",
+    "texto": "En 1961 General Motors instaló en su planta de Ewing Township (Nueva Jersey) el Unimate, el primer robot industrial: un brazo hidráulico que sacaba piezas calientes de fundición y las soldaba a las carrocerías, un trabajo peligroso para las personas. Lo había diseñado George Devol y lo comercializó Joseph Engelberger.",
+    "fuente": "Wikipedia · Unimate",
+    "url": "https://en.wikipedia.org/wiki/Unimate"
+   }
+  ],
+  "ud05-sistemas-expertos/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El primer sistema experto analizaba moléculas",
+    "texto": "DENDRAL, iniciado en 1965 en la Universidad de Stanford por Edward Feigenbaum, Bruce Buchanan, Joshua Lederberg y Carl Djerassi, deducía la estructura de moléculas orgánicas a partir de los datos de un espectrómetro de masas. Se considera el primer sistema experto: separaba por primera vez el conocimiento del químico del programa que razonaba con él.",
+    "fuente": "Wikipedia · Dendral",
+    "url": "https://es.wikipedia.org/wiki/Dendral"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El sistema experto que configuraba ordenadores",
+    "texto": "En los años 80 la empresa DEC usaba XCON (también llamado R1), un sistema experto con miles de reglas, para configurar los pedidos de sus ordenadores VAX: qué componentes y cables necesitaba cada cliente. Se calcula que le ahorraba decenas de millones de dólares al año, pero mantener sus reglas al día era cada vez más difícil.",
+    "fuente": "Wikipedia · Xcon",
+    "url": "https://en.wikipedia.org/wiki/Xcon"
+   }
+  ],
+  "ud06-etica-y-ley/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La primera ley general de IA del mundo",
+    "texto": "El Reglamento (UE) 2024/1689 de inteligencia artificial entró en vigor el 1 de agosto de 2024 y se aplica por fases: desde febrero de 2025 están prohibidas prácticas como la puntuación social, y la mayoría de obligaciones para los sistemas de alto riesgo llegan después. En España lo supervisa la AESIA, con sede en A Coruña.",
+    "fuente": "EUR-Lex · Reglamento (UE) 2024/1689",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1689"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Reconocimiento facial que falla más con las mujeres negras",
+    "texto": "En 2018 el estudio Gender Shades, de Joy Buolamwini y Timnit Gebru (MIT Media Lab), probó tres sistemas comerciales de análisis facial. Al clasificar el género se equivocaban como mucho un 0,8 % con hombres de piel clara y hasta un 34,7 % con mujeres de piel oscura, porque los datos de entrenamiento casi no las incluían.",
+    "fuente": "MIT News · Study finds gender and skin-type bias in commercial AI systems",
+    "url": "https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212"
+   }
+  ]
+ }
+}

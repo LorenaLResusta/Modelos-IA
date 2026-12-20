@@ -1,0 +1,207 @@
+{
+ "agente": {
+  "t": "Agente inteligente",
+  "d": "Sistema que percibe su entorno mediante sensores y actúa sobre él mediante actuadores para conseguir un objetivo. Un termostato es un agente muy simple; un coche autónomo, uno muy complejo.",
+  "s": "1.2"
+ },
+ "entorno": {
+  "t": "Entorno de un agente",
+  "d": "Todo lo que rodea al agente y con lo que interactúa. Se describe por si es observable, determinista, estático, discreto y si hay otros agentes.",
+  "s": "1.2"
+ },
+ "eficiencia_operativa": {
+  "t": "Eficiencia operativa",
+  "d": "Capacidad de una organización de dar su servicio con menos recursos (tiempo, dinero, energía) sin bajar la calidad. La IA la mejora automatizando tareas o decidiendo mejor.",
+  "s": "1.6"
+ },
+ "estado": {
+  "t": "Espacio de estados",
+  "d": "Conjunto de todas las situaciones posibles de un problema. Resolverlo es encontrar una secuencia de acciones que lleve del estado inicial a uno que cumpla el objetivo.",
+  "s": "2.1"
+ },
+ "heuristica": {
+  "t": "Heurística",
+  "d": "Estimación rápida de lo que falta para llegar al objetivo que orienta la búsqueda. Si nunca sobreestima (es admisible), A* encuentra la solución óptima.",
+  "s": "2.4"
+ },
+ "a_estrella": {
+  "t": "A*",
+  "d": "Algoritmo de búsqueda informada que expande primero el estado con menor coste acumulado más heurística. Es el estándar para calcular rutas.",
+  "s": "2.4"
+ },
+ "regla": {
+  "t": "Regla de producción",
+  "d": "Conocimiento escrito como «SI condiciones ENTONCES conclusión o acción». Es la unidad de los sistemas basados en reglas.",
+  "s": "2.6"
+ },
+ "encadenamiento": {
+  "t": "Encadenamiento hacia delante y hacia atrás",
+  "d": "Dos formas de razonar con reglas: hacia delante parte de los hechos y deduce todo lo que puede; hacia atrás parte de una hipótesis y busca hechos que la confirmen.",
+  "s": "2.6"
+ },
+ "difusa": {
+  "t": "Lógica difusa",
+  "d": "Lógica en la que una afirmación puede ser verdadera en un grado entre 0 y 1. Permite razonar con conceptos imprecisos como «bastante llena» o «batería caliente».",
+  "s": "2.7"
+ },
+ "pertenencia": {
+  "t": "Función de pertenencia",
+  "d": "En lógica difusa, función que indica en qué grado (de 0 a 1) un valor pertenece a un conjunto, como el grado en que 38 °C es «caliente».",
+  "s": "2.7"
+ },
+ "red_bayesiana": {
+  "t": "Red bayesiana",
+  "d": "Grafo que representa variables y sus dependencias con probabilidades condicionadas. Permite calcular la probabilidad de una causa a partir de los síntomas observados.",
+  "s": "2.8"
+ },
+ "rpa": {
+  "t": "RPA (automatización robótica de procesos)",
+  "d": "Programas que imitan lo que hace una persona delante de una pantalla para automatizar tareas repetitivas sin cambiar las aplicaciones.",
+  "s": "1.6"
+ },
+ "pln": {
+  "t": "Procesamiento del lenguaje natural (PLN)",
+  "d": "Rama de la IA que permite a las máquinas analizar, entender y generar lenguaje humano, escrito o hablado.",
+  "s": "3.1"
+ },
+ "linguistica_computacional": {
+  "t": "Lingüística computacional",
+  "d": "Disciplina que estudia el lenguaje con métodos computacionales y aporta al PLN las descripciones de la lengua: morfología, sintaxis, semántica y pragmática.",
+  "s": "3.2"
+ },
+ "corpus": {
+  "t": "Corpus",
+  "d": "Colección de textos reunidos con un criterio y, a menudo, anotados (categorías, entidades, sentimiento) para estudiar la lengua o entrenar y evaluar sistemas de PLN.",
+  "s": "3.2"
+ },
+ "anotacion": {
+  "t": "Guía de anotación",
+  "d": "Documento que fija cómo etiquetar un corpus para que varias personas lo hagan igual. Su calidad se mide con el acuerdo entre anotadores.",
+  "s": "3.3"
+ },
+ "lema": {
+  "t": "Lema",
+  "d": "Forma canónica de una palabra, la del diccionario: «frenaban» y «frenó» tienen el lema «frenar».",
+  "s": "3.1"
+ },
+ "ner": {
+  "t": "Reconocimiento de entidades (NER)",
+  "d": "Tarea de PLN que localiza en un texto nombres de personas, lugares, organizaciones, fechas o cantidades y los etiqueta con su tipo.",
+  "s": "3.5"
+ },
+ "embedding": {
+  "t": "Embedding (vector semántico)",
+  "d": "Representación de una palabra o un texto como un vector de números en el que los significados parecidos quedan cerca.",
+  "s": "3.4"
+ },
+ "llm": {
+  "t": "Gran modelo de lenguaje (LLM)",
+  "d": "Red neuronal entrenada con enormes cantidades de texto para predecir el siguiente token. Redacta y resume, pero no comprueba que lo que dice sea cierto.",
+  "s": "3.4"
+ },
+ "robot_manipulador": {
+  "t": "Robot manipulador",
+  "d": "Brazo robótico formado por eslabones unidos por articulaciones, con una herramienta (efector final) en el extremo. Es el robot industrial más común.",
+  "s": "4.1"
+ },
+ "grados_libertad": {
+  "t": "Grados de libertad",
+  "d": "Número de movimientos independientes que puede hacer un robot. Un brazo de seis articulaciones tiene seis grados de libertad y puede colocar su herramienta en cualquier posición y orientación de su alcance.",
+  "s": "4.2"
+ },
+ "cinematica_directa": {
+  "t": "Cinemática directa",
+  "d": "Cálculo de la posición y orientación del extremo del robot a partir de los ángulos de sus articulaciones. Siempre tiene una única solución.",
+  "s": "4.3"
+ },
+ "cinematica_inversa": {
+  "t": "Cinemática inversa",
+  "d": "Cálculo de los ángulos de las articulaciones necesarios para llevar el extremo del robot a una posición dada. Puede tener varias soluciones o ninguna.",
+  "s": "4.3"
+ },
+ "espacio_trabajo": {
+  "t": "Espacio de trabajo",
+  "d": "Conjunto de puntos que puede alcanzar el extremo de un robot. Fuera de él, la cinemática inversa no tiene solución.",
+  "s": "4.3"
+ },
+ "pid": {
+  "t": "Controlador PID",
+  "d": "Controlador clásico que calcula la acción sumando tres términos sobre el error: proporcional (al error actual), integral (al error acumulado) y derivativo (a su velocidad de cambio).",
+  "s": "4.4"
+ },
+ "ros": {
+  "t": "ROS 2",
+  "d": "Robot Operating System: conjunto libre de bibliotecas y herramientas para programar robots como nodos que se comunican por mensajes. Es el estándar en investigación y cada vez más en la industria.",
+  "s": "4.5"
+ },
+ "sistema_experto": {
+  "t": "Sistema experto",
+  "d": "Programa que reproduce el razonamiento de una persona experta en un campo concreto mediante una base de conocimiento y un motor de inferencia.",
+  "s": "5.1"
+ },
+ "motor_inferencia": {
+  "t": "Motor de inferencia",
+  "d": "Parte de un sistema experto que decide qué reglas aplicar sobre los hechos conocidos para deducir hechos nuevos.",
+  "s": "5.1"
+ },
+ "ingenieria_conocimiento": {
+  "t": "Ingeniería del conocimiento",
+  "d": "Proceso de extraer el conocimiento de las personas expertas (entrevistas, casos, observación) y escribirlo como reglas o hechos que un sistema pueda usar.",
+  "s": "5.2"
+ },
+ "sistema_dinamico": {
+  "t": "Sistema dinámico",
+  "d": "Sistema cuyo estado cambia con el tiempo según unas reglas, como la temperatura de una batería que se carga. Se simula paso a paso.",
+  "s": "5.3"
+ },
+ "lazo_cerrado": {
+  "t": "Control en lazo cerrado",
+  "d": "Control que mide la salida del sistema y la compara con el valor deseado para corregir la acción. Un termostato funciona en lazo cerrado.",
+  "s": "5.5"
+ },
+ "controlador_difuso": {
+  "t": "Controlador difuso",
+  "d": "Controlador que decide la acción con reglas de lógica difusa («si la batería está caliente y la carga es alta, baja mucho la corriente»), sin necesitar un modelo matemático del sistema.",
+  "s": "5.6"
+ },
+ "rgpd": {
+  "t": "RGPD",
+  "d": "Reglamento General de Protección de Datos (Reglamento (UE) 2016/679). Regula cómo se tratan los datos personales en la Unión Europea y los derechos de las personas.",
+  "s": "6.2"
+ },
+ "aiact": {
+  "t": "Reglamento europeo de IA",
+  "d": "Reglamento (UE) 2024/1689, la primera ley general de inteligencia artificial. Clasifica los sistemas por niveles de riesgo y fija obligaciones para quien los desarrolla y quien los usa.",
+  "s": "6.3"
+ },
+ "security_by_design": {
+  "t": "Seguridad desde el diseño",
+  "d": "Principio de incorporar la protección frente a errores y ataques desde el primer día del proyecto, no como un añadido al final (security by design).",
+  "s": "6.4"
+ },
+ "privacy_by_design": {
+  "t": "Privacidad desde el diseño",
+  "d": "Principio, recogido en el artículo 25 del RGPD, de diseñar los sistemas para que traten solo los datos personales necesarios y los protejan por defecto (privacy by design).",
+  "s": "6.5"
+ },
+ "envenenamiento": {
+  "t": "Envenenamiento de datos",
+  "d": "Ataque que introduce ejemplos manipulados en los datos de entrenamiento para que el modelo aprenda un comportamiento erróneo o una puerta trasera.",
+  "s": "6.4"
+ },
+ "ejemplo_adversario": {
+  "t": "Ejemplo adversario",
+  "d": "Entrada modificada a propósito, a veces de forma imperceptible, para que un modelo se equivoque.",
+  "s": "6.4"
+ },
+ "sesgo": {
+  "t": "Sesgo",
+  "d": "Error sistemático que hace que un sistema trate de forma distinta, y normalmente injusta, a un grupo de personas. Puede venir de los datos, del diseño o del uso.",
+  "s": "6.6"
+ },
+ "paridad": {
+  "t": "Paridad demográfica",
+  "d": "Métrica de equidad que compara la proporción de decisiones favorables entre grupos. Si un sistema aprueba al 60 % de un grupo y al 30 % de otro, no hay paridad.",
+  "s": "6.6"
+ }
+}

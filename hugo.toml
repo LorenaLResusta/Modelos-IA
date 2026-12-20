@@ -1,0 +1,69 @@
+# Sitio Hugo de los apuntes de Modelos de inteligencia artificial (5071) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Modelos-IA/"
+locale = "es-es"
+title = "Modelos de inteligencia artificial · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5071 Modelos de inteligencia artificial · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "Russell y Norvig · Artificial Intelligence: A Modern Approach"
+    url = "https://aima.cs.berkeley.edu/"
+    weight = 10
+  [[menu.after]]
+    name = "spaCy · Guía de uso"
+    url = "https://spacy.io/usage"
+    weight = 20
+  [[menu.after]]
+    name = "Reglamento europeo de IA (texto en el DOUE)"
+    url = "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1689"
+    weight = 30
+  [[menu.after]]
+    name = "AESIA · Agencia Española de Supervisión de la IA"
+    url = "https://aesia.digital.gob.es/"
+    weight = 40
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]
