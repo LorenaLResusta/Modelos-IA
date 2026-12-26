@@ -1,0 +1,53 @@
+quiz:
+- q: "¿Qué busca primero la búsqueda en profundidad?"
+  o: ["Un camino hasta el final", "Todos los de un nivel", "El más barato", "El mejor"]
+  e: "Gasta poca memoria, pero puede tardar o dar un camino largo."
+  ref: "3-búsqueda-no-informada"
+- q: "¿Qué suma f(n) en A*?"
+  o: ["Lo recorrido más lo que se estima que falta", "Los nodos", "Los errores", "Los minutos"]
+  e: "f(n) = g(n) + h(n)."
+  ref: "4-búsqueda-informada-heurísticas-y-a"
+- q: "¿Cuál es una heurística admisible para ir en bici?"
+  o: ["La distancia en línea recta", "El doble de la distancia real", "Un número al azar", "El número de semáforos"]
+  e: "Nunca exagera lo que falta."
+  ref: "4-búsqueda-informada-heurísticas-y-a"
+- q: "Una regla dice «SI batería baja Y lluvia ENTONCES taller». ¿Qué es la parte del SI?"
+  o: ["El antecedente", "El consecuente", "El motor", "La heurística"]
+  e: "El consecuente es lo que se concluye."
+  ref: "6-sistemas-basados-en-reglas"
+- q: "¿Qué tarea es buena candidata para automatizar?"
+  o: ["Repetitiva, con reglas claras y mucho volumen", "Creativa", "Única", "Con excepciones constantes"]
+  e: "Empieza por lo aburrido y frecuente."
+  ref: "5-modelos-de-automatización-de-tareas"
+- q: "¿Qué hace la desfusificación?"
+  o: ["Convierte el resultado difuso en un número concreto", "Apaga un incendio", "Crea reglas", "Borra datos"]
+  e: "El motor necesita una orden exacta."
+  ref: "7-razonamiento-impreciso-lógica-difusa"
+- q: "Una prueba acierta el 99 %, pero la avería es rarísima. ¿Qué pasa si da positivo?"
+  o: ["Puede ser falsa alarma con bastante probabilidad", "Es seguro que hay avería", "No significa nada", "Está rota"]
+  e: "Bayes: cuenta también lo rara que es la avería."
+  ref: "8-razonamiento-con-incertidumbre-probabilidad-y-redes-bayesianas"
+parejas:
+- ["Estado inicial", "Donde empieza la búsqueda"]
+- ["Anchura", "Nivel a nivel"]
+- ["Coste uniforme", "Primero lo más barato"]
+- ["Grado de pertenencia", "Cuánto cumple algo"]
+- ["Red bayesiana", "Causas y probabilidades"]
+- ["Base de hechos", "Lo que se sabe ahora"]
+caza:
+  titulo: "A* en Python con tres errores"
+  lineas:
+  - ["def a_estrella(grafo, h, ini, fin):"]
+  - ["    cola = [(h[ini], 0, ini, [ini])]"]
+  - ["    mejor = {}"]
+  - ["    while cola:"]
+  - ["        f, g, n, camino = cola.pop()", "Saca el último. Hay que sacar el de menor f, con heapq.heappop."]
+  - ["        if n == fin:"]
+  - ["            return g, camino"]
+  - ["        if n in mejor and mejor[n] <= g:"]
+  - ["            continue"]
+  - ["        mejor[n] = g"]
+  - ["        for vecino, coste in grafo[n]:"]
+  - ["            nuevo = coste", "Olvida lo ya recorrido: es g + coste."]
+  - ["            heapq.heappush(cola, (h[vecino], nuevo, vecino, camino + [vecino]))", "La prioridad es nuevo + h[vecino]. Solo con h sería una búsqueda voraz."]
+  - ["    return None"]

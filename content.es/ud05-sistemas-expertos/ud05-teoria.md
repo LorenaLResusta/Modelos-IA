@@ -256,3 +256,6 @@ El comportamiento del sistema depende de **cómo** se ha escrito el controlador:
   answer: 1
   explain: "Las reglas se escriben como las explicaría una persona experta."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-sistemas-expertos/ud05-juego/): quiz, parejas y caza de errores.

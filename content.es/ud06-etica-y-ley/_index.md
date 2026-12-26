@@ -13,5 +13,6 @@ Un sistema de IA puede discriminar, filtrar datos personales o fallar ante un at
 |---|---|
 | [Teoría](/ud06-etica-y-ley/ud06-teoria/) | Códigos deontológicos, riesgos, RGPD y datos personales, Reglamento (UE) 2024/1689, ataques a sistemas de IA, security by design, privacy by design, sesgos de género, métricas y corrección (6 h) |
 | [Prácticas](/ud06-etica-y-ley/ud06-practicas/) | Clasificar sistemas por riesgo, evaluación de impacto, ataques y defensas, privacidad desde el diseño, auditoría de sesgo de género y tarea del proyecto (9 h) |
+| [Juego](/ud06-etica-y-ley/ud06-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 15 horas (6 h de teoría y 9 h de prácticas).

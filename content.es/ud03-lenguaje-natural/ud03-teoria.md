@@ -286,3 +286,6 @@ En los datos de BiciTuria, 892 de las 2 500 quejas salen urgentes con esta regla
   answer: 1
   explain: "Si hay una solución más simple y fiable, la IA sobra."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-lenguaje-natural/ud03-juego/): quiz, parejas y caza de errores.

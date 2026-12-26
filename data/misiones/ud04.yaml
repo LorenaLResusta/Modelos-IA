@@ -1,0 +1,53 @@
+quiz:
+- q: "¿Qué es un grado de libertad?"
+  o: ["Un movimiento independiente", "Un permiso", "Una temperatura", "Un cable"]
+  e: "Tu brazo tiene siete."
+  ref: "2-modelar-un-robot-manipulador"
+- q: "Quieres llevar la pinza a un punto. ¿Qué calculas?"
+  o: ["La cinemática inversa: los ángulos necesarios", "La directa", "El peso", "El color"]
+  e: "La directa va de los ángulos al punto."
+  ref: "3-cinemática-directa-e-inversa"
+- q: "¿Qué hace la parte D de un PID?"
+  o: ["Frena cuando el error cambia deprisa", "Suma el error pasado", "Mide la distancia", "Apaga"]
+  e: "Evita pasarse. La I corrige el error que queda siempre."
+  ref: "4-control-del-movimiento"
+- q: "¿Qué es un robot colaborativo?"
+  o: ["Uno preparado para trabajar cerca de personas", "Uno que habla", "Dos robots", "Uno barato"]
+  e: "Se detiene al notar contacto."
+  ref: "1-robots-tipos-y-aplicaciones"
+- q: "¿Qué se comprueba antes de mover un robot real?"
+  o: ["La trayectoria en simulación y la parada de emergencia", "El color", "La wifi", "Nada"]
+  e: "Las primeras pruebas, a baja velocidad."
+  ref: "6-diseñar-un-sistema-robotizado"
+- q: "¿Qué método consiste en guiar el brazo con la mano y grabar puntos?"
+  o: ["Programación por guiado", "Fuera de línea", "PLN", "Cinemática"]
+  e: "Fácil de aprender, pero para la producción mientras se programa."
+  ref: "5-programar-robots"
+- q: "El controlador oscila sin parar. ¿Qué pruebas?"
+  o: ["Bajar la ganancia proporcional o subir la derivativa", "Subir la proporcional", "Quitar el sensor", "Pintarlo"]
+  e: "Demasiada fuerza de corrección hace que se pase."
+  ref: "4-control-del-movimiento"
+parejas:
+- ["Articulación", "Une dos eslabones"]
+- ["Efector final", "Pinza o herramienta"]
+- ["Espacio de trabajo", "Hasta dónde llega"]
+- ["Encóder", "Mide el ángulo"]
+- ["ROS 2", "Comunica las partes de un robot"]
+- ["SCARA", "Rápido para coger y colocar"]
+caza:
+  titulo: "Control de un brazo con tres errores"
+  lineas:
+  - ["def pid(objetivo, medida, est, dt):"]
+  - ["    error = medida - objetivo", "Está al revés: es objetivo - medida. Corregiría en sentido contrario."]
+  - ["    est[\"suma\"] += error * dt"]
+  - ["    deriv = (error - est[\"previo\"]) / dt"]
+  - ["    est[\"previo\"] = error"]
+  - ["    return KP * error + KI * est[\"suma\"] + KD * deriv"]
+  - [""]
+  - ["def mueve(angulo):"]
+  - ["    motor.ir_a(math.sin(angulo))", "El motor espera un ángulo, no su seno."]
+  - [""]
+  - ["while True:"]
+  - ["    orden = pid(objetivo, encoder.lee(), est, dt=0.01)"]
+  - ["    motor.par(orden)", "Falta limitar la orden al par máximo y comprobar la parada de emergencia."]
+  - ["    time.sleep(0.01)"]

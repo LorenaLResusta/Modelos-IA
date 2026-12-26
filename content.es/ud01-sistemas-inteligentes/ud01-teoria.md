@@ -180,6 +180,9 @@ Antes de proponer IA para un proceso, responde por escrito a estas preguntas:
 
 Si la respuesta a la pregunta 4 es «una regla de tres líneas», no hace falta IA: basta con programar bien.
 
+> [!TIP]
+> **Prueba la opción aburrida.** Antes de proponer IA, pregunta si se arregla con un formulario mejor o con una hoja de cálculo. Muchas veces, sí.
+
 {{< practicas "1.7" >}}
 
 ## Autoevaluación
@@ -210,3 +213,6 @@ Si la respuesta a la pregunta 4 es «una regla de tres líneas», no hace falta 
   answer: 1
   explain: "Sin problema e indicador no se puede saber si la IA mejora algo."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-sistemas-inteligentes/ud01-juego/): quiz, parejas y caza de errores.

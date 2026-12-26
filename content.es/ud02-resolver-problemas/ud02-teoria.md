@@ -150,6 +150,9 @@ pasos:
     cambiar: {m: "Mismo resultado, menos trabajo"}
 {{< /animacion >}}
 
+> [!TIP]
+> **Sigue A\* con lápiz.** Dibuja cinco nodos y apunta g, h y f en cada uno. Tras hacerlo una vez a mano, el código se entiende solo.
+
 {{< practicas "2.4" >}}
 
 ## 5. Modelos de automatización de tareas
@@ -346,3 +349,6 @@ Para valorar la adecuación de un modelo, comprueba que cumple los requisitos de
   answer: 1
   explain: "Es de caja blanca: la traza explica cada decisión."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-resolver-problemas/ud02-juego/): quiz, parejas y caza de errores.

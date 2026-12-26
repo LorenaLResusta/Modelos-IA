@@ -1,0 +1,46 @@
+quiz:
+- q: "¿Qué pide la transparencia?"
+  o: ["Que la gente sepa que hay una IA y cómo le afecta", "Publicar las claves", "Usar cristal", "Enseñar los datos de todos"]
+  e: "Explicado de forma que se entienda."
+  ref: "1-riesgos-y-códigos-éticos"
+- q: "¿Qué sistema es de riesgo mínimo?"
+  o: ["Un filtro de spam", "Uno que selecciona personal", "Uno que decide becas", "Uno de vigilancia masiva"]
+  e: "No tiene obligaciones especiales."
+  ref: "3-el-reglamento-europeo-de-ia"
+- q: "¿Qué es envenenar los datos?"
+  o: ["Meter ejemplos falsos en el entrenamiento", "Borrarlos", "Cifrarlos", "Ordenarlos"]
+  e: "Comprueba de dónde vienen y busca cambios bruscos."
+  ref: "4-seguridad-desde-el-diseño"
+- q: "¿Qué es una inyección de instrucciones?"
+  o: ["Un texto que intenta que el asistente desobedezca", "Una vacuna", "Un fallo de disco", "Una actualización"]
+  e: "No des a un asistente permisos que no necesita."
+  ref: "4-seguridad-desde-el-diseño"
+- q: "¿Qué consigue la privacidad diferencial?"
+  o: ["Dar estadísticas sin delatar a nadie, añadiendo ruido", "Datos exactos", "Más velocidad", "Menos disco"]
+  e: "Menos exactitud a cambio de más protección."
+  ref: "5-privacidad-desde-el-diseño"
+- q: "Los anuncios de empleo técnico se enseñan más a hombres. ¿Qué es?"
+  o: ["Un sesgo de género", "Una casualidad", "Un acierto", "Un virus"]
+  e: "Se mide y se corrige."
+  ref: "6-sesgos-de-género-en-ia-y-big-data"
+- q: "¿Quién revisa una decisión importante de un sistema automático?"
+  o: ["Una persona con capacidad para cambiarla", "Otra máquina", "Nadie", "El proveedor"]
+  e: "Mirar y firmar sin poder cambiar nada no es supervisar."
+  ref: "3-el-reglamento-europeo-de-ia"
+parejas:
+- ["RGPD", "Protección de datos personales"]
+- ["Reglamento de IA", "Obligaciones según el riesgo"]
+- ["Aprendizaje federado", "Los datos no salen del dispositivo"]
+- ["Datos sintéticos", "Inventados con patrones reales"]
+- ["Ejemplo adversario", "Pequeño cambio que engaña al modelo"]
+- ["Impacto dispar", "Compara tasas entre grupos"]
+caza:
+  titulo: "Revisión ética de un asistente, con tres errores"
+  lineas:
+  - ["1. Se avisa de que es un asistente automático."]
+  - ["2. Guarda las conversaciones con nombre para siempre.", "Hace falta un plazo y quitar lo que identifique."]
+  - ["3. Se ha probado con frases en castellano y valenciano."]
+  - ["4. Puede anular abonos sin que nadie lo confirme.", "Demasiado permiso: un engaño bastaría. Se pide confirmación."]
+  - ["5. Un equipo revisa cada mes una muestra de respuestas."]
+  - ["6. Se midió el acierto total, y no por grupos.", "Puede fallar más con mayores o con quien no domina el idioma. Se mide por grupos."]
+  - ["7. Siempre se puede hablar con una persona."]
