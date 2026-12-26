@@ -13,5 +13,6 @@ Un robot es un sistema inteligente con cuerpo: percibe, decide y se mueve. Model
 |---|---|
 | [Teoría](/ud04-robotica/ud04-teoria/) | Tipos de robots y aplicaciones, grados de libertad, cinemática directa e inversa, espacio de trabajo y singularidades, trayectorias, control PID, programación guiada, textual y fuera de línea, ROS 2, diseño de una célula robotizada (6 h) |
 | [Prácticas](/ud04-robotica/ud04-practicas/) | Clasificar robots, cinemática directa de un brazo plano, cinemática inversa y alcance, trayectorias y control, comparar formas de programar, diseñar la célula de baterías y tarea del proyecto (9 h) |
+| [Juego](/ud04-robotica/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 15 horas (6 h de teoría y 9 h de prácticas).

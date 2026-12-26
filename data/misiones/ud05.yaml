@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué guarda la base de conocimiento?"
+  o: ["Las reglas de quien sabe del tema", "Los registros", "Las fotos", "Las copias"]
+  e: "La base de hechos guarda el caso concreto."
+  ref: "1-estructura-de-un-sistema-experto"
+- q: "¿Qué es lo más difícil al construir un sistema experto?"
+  o: ["Conseguir que la persona experta explique lo que hace", "Instalarlo", "Pagar", "El nombre"]
+  e: "Mucho conocimiento es automático: «lo noto al oído»."
+  ref: "2-construir-y-explicar-un-sistema-experto"
+- q: "¿Qué es una variable de estado?"
+  o: ["Lo que necesitas saber ahora para predecir después", "Un país", "Una orden", "Un error"]
+  e: "En un depósito, el nivel de agua."
+  ref: "3-representar-y-simular-un-sistema-dinámico"
+- q: "Simulas con pasos de tiempo muy grandes. ¿Qué puede pasar?"
+  o: ["Que el resultado sea falso o inestable", "Que sea más exacto", "Nada", "Que gaste más luz"]
+  e: "Prueba con la mitad del paso: si cambia mucho, era demasiado grande."
+  ref: "3-representar-y-simular-un-sistema-dinámico"
+- q: "¿Qué indica la constante de tiempo?"
+  o: ["Lo rápido que responde el sistema", "La hora", "El precio", "El tamaño"]
+  e: "Tras una constante, ha hecho el 63 % del cambio."
+  ref: "4-cómo-influyen-las-características-del-sistema"
+- q: "¿Qué ventaja tiene el lazo cerrado?"
+  o: ["Mide el resultado y corrige", "Es más barato", "No necesita sensor", "No falla"]
+  e: "Un tostador con temporizador es lazo abierto."
+  ref: "5-estrategias-de-control"
+- q: "¿Para qué se añade histéresis a un termostato?"
+  o: ["Para que no se encienda y apague sin parar", "Para calentar más", "Para medir mejor", "Para ahorrar cable"]
+  e: "Enciende a 19 y apaga a 21."
+  ref: "5-estrategias-de-control"
+parejas:
+- ["Motor de inferencia", "Aplica las reglas"]
+- ["Módulo de explicación", "Dice por qué"]
+- ["Consigna", "Valor que se quiere"]
+- ["Perturbación", "Algo externo que molesta"]
+- ["Realimentación", "Usar la salida para corregir"]
+- ["Régimen permanente", "Cuando ya no cambia"]
+caza:
+  titulo: "Reglas de un sistema experto con tres errores"
+  lineas:
+  - ["R1: SI chirría Y frena mal ENTONCES pastillas gastadas"]
+  - ["R2: SI la cadena salta ENTONCES cambio desajustado"]
+  - ["R3: SI la batería está por debajo del 15 % ENTONCES cargar"]
+  - ["R4: SI la batería está por debajo del 15 % ENTONCES poner en servicio", "Contradice a R3. Hay que revisar las reglas para que no choquen."]
+  - ["R5: SI pastillas gastadas ENTONCES retirar la bici"]
+  - ["R6: SI retirar la bici ENTONCES pastillas gastadas", "Con R5 forma un círculo, y se puede retirar una bici por otras causas."]
+  - ["R7: SI hace un ruido raro ENTONCES avería", "Demasiado vaga: ¿qué ruido y qué avería? No ayuda a decidir."]
+  - ["Explicación: «Se retira porque chirría y frena mal (R1, R5)»"]

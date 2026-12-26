@@ -13,5 +13,6 @@ El lenguaje humano es ambiguo y depende del contexto. Caracterizas el procesamie
 |---|---|
 | [Teoría](/ud03-lenguaje-natural/ud03-teoria/) | Niveles (morfología, sintaxis, semántica, pragmática), lingüística computacional, equipos mixtos, reglas y gramáticas, modelos estadísticos, embeddings y LLM, potencial y límites, cuándo es factible (6 h) |
 | [Prácticas](/ud03-lenguaje-natural/ud03-practicas/) | Analizar textos con spaCy, extraer piezas y códigos con reglas, anotar un corpus con criterios lingüísticos, clasificador de quejas, límites de un LLM y tarea del proyecto (9 h) |
+| [Juego](/ud03-lenguaje-natural/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 15 horas (6 h de teoría y 9 h de prácticas).

@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué es un agente?"
+  o: ["Algo que percibe su entorno y actúa", "Un espía", "Un tipo de fichero", "Una base de datos"]
+  e: "Un robot aspirador es un agente."
+  ref: "2-agentes-y-entornos"
+- q: "¿Qué cuatro partes tiene una ficha REAS?"
+  o: ["Rendimiento, entorno, actuadores y sensores", "Red, equipo, antena y señal", "Reglas, errores, avisos y salidas", "Robot, energía, agua y sol"]
+  e: "Obliga a pensar qué significa hacerlo bien."
+  ref: "2-agentes-y-entornos"
+- q: "Un entorno que cambia mientras el agente piensa es…"
+  o: ["dinámico", "estático", "discreto", "conocido"]
+  e: "El tráfico lo es. Un crucigrama, no."
+  ref: "2-agentes-y-entornos"
+- q: "¿En qué año se acuñó «inteligencia artificial» en Dartmouth?"
+  o: ["1956", "1936", "1997", "2012"]
+  e: "En 1997 Deep Blue ganó a Kaspárov."
+  ref: "3-una-historia-en-cinco-etapas"
+- q: "¿Qué impulsó el aprendizaje profundo desde 2012?"
+  o: ["Más datos y GPU más potentes", "Una ley", "Un nuevo lenguaje", "Los móviles plegables"]
+  e: "Muchas ideas ya existían décadas antes."
+  ref: "3-una-historia-en-cinco-etapas"
+- q: "Un comercio quiere «poner IA». ¿Qué preguntas primero?"
+  o: ["¿Qué problema tenéis y cómo se mide?", "¿Qué marca os gusta?", "¿Cuántas GPU tenéis?", "¿De qué color?"]
+  e: "A veces la solución es una hoja de cálculo."
+  ref: "7-analizar-una-oportunidad-de-ia"
+- q: "¿Qué hace la visión artificial?"
+  o: ["Interpreta imágenes", "Mejora las gafas", "Dibuja planos", "Ilumina"]
+  e: "Por ejemplo, contar bicis en una foto."
+  ref: "4-campos-de-aplicación"
+parejas:
+- ["Agente reactivo", "Responde solo a lo que percibe ahora"]
+- ["Agente con objetivos", "Elige acciones para lograr algo"]
+- ["Agente que aprende", "Mejora con la experiencia"]
+- ["Sensor", "Percibe"]
+- ["Actuador", "Actúa"]
+- ["Asistente de voz", "Interacción sin pantalla"]
+caza:
+  titulo: "Ficha REAS de un robot aspirador, con tres errores"
+  lineas:
+  - ["Agente: robot aspirador"]
+  - ["Rendimiento: suelo limpio, poca batería, sin golpes"]
+  - ["Entorno: una vivienda con muebles y personas"]
+  - ["Actuadores: ruedas, cepillo y sensor de polvo", "El sensor de polvo percibe: es un sensor."]
+  - ["Sensores: cámara, choque, desnivel y batería"]
+  - ["Tipo de entorno: totalmente observable, porque tiene cámara", "No ve las otras habitaciones ni debajo del sofá: es parcialmente observable."]
+  - ["Tipo de entorno: estático, porque los muebles no se mueven", "Las personas y las mascotas sí. Es dinámico."]
+  - ["Tipo de agente: con modelo, porque guarda un mapa"]

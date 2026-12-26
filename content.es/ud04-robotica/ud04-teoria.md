@@ -186,6 +186,9 @@ def simular(kp, ki, kd, carga=0.0, ref=90, T=3.0):
 
 Ajustar un PID es buscar un equilibrio: más integral elimina el error pero hace que se pase más. Este ajuste se llama **sintonía** y se hace con reglas prácticas, con simulación o probando con cuidado sobre el robot real.
 
+> [!TIP]
+> **Ajusta el PID en este orden:** sube P hasta que oscile un poco, añade D para calmarlo y al final un poco de I para quitar el error que queda.
+
 {{< practicas "4.4" >}}
 
 ## 5. Programar robots
@@ -270,3 +273,6 @@ La decisión depende de los pesos: si el coste pesara mucho más, podría ganar 
   answer: 1
   explain: "Permite reutilizar componentes sea cual sea la marca."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-robotica/ud04-juego/): quiz, parejas y caza de errores.

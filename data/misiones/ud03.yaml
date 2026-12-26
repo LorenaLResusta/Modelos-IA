@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué estudia la morfología?"
+  o: ["La forma de las palabras", "El sonido", "El significado", "La letra a mano"]
+  e: "«Frenaban»: verbo, pasado, plural."
+  ref: "1-qué-es-el-procesamiento-del-lenguaje-natural"
+- q: "¿Qué aporta una lingüista al equipo?"
+  o: ["Criterios claros para etiquetar y casos difíciles", "Solo corrige tildes", "Servidores", "Nada"]
+  e: "La ambigüedad es su especialidad."
+  ref: "2-lingüística-computacional-el-papel-del-lingüista"
+- q: "¿Para qué se escribe una guía de anotación?"
+  o: ["Para que todas las personas etiqueten igual", "Para decorar", "Para el cliente", "Para ahorrar papel"]
+  e: "Con ejemplos de los casos dudosos."
+  ref: "3-trabajar-en-equipo-lingüistas-e-informáticos"
+- q: "¿Qué técnica reconoce bien un código como «BT-0042»?"
+  o: ["Una expresión regular", "Una red enorme", "Una encuesta", "La traducción"]
+  e: "Si el patrón es fijo, una regla basta."
+  ref: "4-técnicas-reglas-estadística-y-redes-neuronales"
+- q: "¿Qué frase es difícil para un modelo?"
+  o: ["«Qué bien, otra vez cerrado»", "«La puerta está cerrada»", "«Abre a las nueve»", "«Falta una rueda»"]
+  e: "La ironía dice lo contrario de lo que se lee."
+  ref: "5-potencial-y-límites"
+- q: "Llegan 5 mensajes al mes. ¿Merece la pena un sistema de PLN?"
+  o: ["No: que los lea una persona", "Sí", "Solo con GPU", "Solo en inglés"]
+  e: "Hace falta volumen para compensar el coste."
+  ref: "6-cuándo-es-factible-aplicar-pln"
+- q: "¿Qué métrica importa si no quieres perder ninguna queja de seguridad?"
+  o: ["El recall de esa clase", "La exactitud total", "El tiempo", "La longitud"]
+  e: "Una queja de frenos perdida puede acabar en un accidente."
+  ref: "7-un-sistema-de-pln-para-una-tarea-concreta"
+parejas:
+- ["Sintaxis", "Cómo se ordenan las palabras"]
+- ["Semántica", "Qué significan"]
+- ["Pragmática", "Qué se quiere decir en ese contexto"]
+- ["Kappa", "Acuerdo entre quienes etiquetan"]
+- ["Stemming", "Recorta la palabra a su raíz"]
+- ["NER", "Encuentra nombres y lugares"]
+caza:
+  titulo: "Guía de anotación con tres errores"
+  lineas:
+  - ["Tarea: clasificar avisos en frenos, cadena, app u otros"]
+  - ["1. Cada aviso lo etiquetan dos personas por separado."]
+  - ["2. Si no coinciden, se borra el aviso.", "Los casos difíciles son los más útiles. Se discuten y se mejora la guía."]
+  - ["3. «No frena bien» va en frenos."]
+  - ["4. Si habla de frenos y de la app, cada persona elige.", "Hay que fijar un criterio: por ejemplo, prioridad a la seguridad o varias etiquetas."]
+  - ["5. Se calcula la kappa con 100 avisos antes de seguir."]
+  - ["6. Se anotan también el nombre y el teléfono de quien avisa.", "No hacen falta para clasificar. Se quitan antes de etiquetar."]
+  - ["7. La guía lleva versión y fecha."]

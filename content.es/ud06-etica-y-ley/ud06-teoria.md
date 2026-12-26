@@ -119,6 +119,9 @@ Con el 60 % envenenado, la exactitud global todavía parece aceptable, pero las 
 
 Integrar la seguridad en el proceso es: modelar las amenazas al diseñar, proteger la cadena de datos y de modelos (origen, versiones, firmas), probar el modelo con entradas maliciosas antes de desplegar, dejar siempre una vía de **supervisión humana** y un plan para desactivar el modelo, y registrar sus decisiones. Guías como el OWASP Top 10 para aplicaciones con LLM recogen los fallos más frecuentes.
 
+> [!WARNING]
+> **Error típico:** dar a un asistente la clave de administrador. Un texto malicioso puede convencerlo de usarla. Dale solo lo que necesita y pide confirmación en lo importante.
+
 {{< practicas "6.4" >}}
 
 ## 5. Privacidad desde el diseño
@@ -218,3 +221,6 @@ Para medir hace falta conocer el género, así que la equidad y la minimización
   answer: 1
   explain: "Por debajo del 80 % se considera sospechoso."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-etica-y-ley/ud06-juego/): quiz, parejas y caza de errores.
