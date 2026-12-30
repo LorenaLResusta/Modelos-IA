@@ -146,6 +146,8 @@ clf = LogisticRegression(max_iter=1000).fit(v.fit_transform(textos_ent), cat_ent
 clf.predict(v.transform(["se me ha salido la cadena"]))   # ['cadena']
 ```
 
+{{< ilustra id="ud03-ngrama" alt="Un modelo de bigramas ha contado qué palabra sigue a buenos en los textos: días en 60 de cada 100 casos, amigos en 35 y precios en 5. Propone la más frecuente, días." pie="El modelo cuenta qué palabra ha venido después y propone la más frecuente." >}}
+
 ### Redes neuronales, embeddings y grandes modelos de lenguaje
 
 Un **{{< g "embedding" "embedding" >}}** representa cada palabra o frase como un vector de cientos de números en el que los significados parecidos quedan cerca: «freno» y «frenar» casi juntos, «freno» y «sillín» más lejos. Así, el modelo entiende sinónimos que nunca ha visto en los ejemplos.
@@ -188,6 +190,8 @@ pasos:
     resaltar: [ca]
     cambiar: {m: "Categoría y confianza"}
 {{< /animacion >}}
+
+{{< ilustra id="ud02-embeddings" alt="Cada palabra es un punto. Bici, patinete y tranvía quedan juntas, lluvia y viento forman otro grupo y pan está lejos. Palabras de significado parecido caen cerca." pie="Lo que se parece cae cerca." >}}
 
 {{< practicas "3.4" >}}
 

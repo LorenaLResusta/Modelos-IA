@@ -52,6 +52,8 @@ Hay dos formas de describir dónde está el robot:
 
 Los problemas del **modelado cinemático** son pasar de un espacio a otro, saber qué puntos puede alcanzar el robot y detectar las posiciones en las que pierde movilidad. Para entenderlos basta con un brazo **plano de dos articulaciones**, con un eslabón de 0,40 m y otro de 0,30 m.
 
+{{< ilustra id="ud04-robot" alt="Un brazo robot con base fija, dos articulaciones que giran un ángulo cada una, dos eslabones rígidos y la pinza en la punta." pie="Eslabones, articulaciones y pinza: con los ángulos se sabe dónde está la pinza." >}}
+
 {{< practicas "4.2" >}}
 
 ## 3. Cinemática directa e inversa
@@ -185,6 +187,8 @@ def simular(kp, ki, kd, carga=0.0, ref=90, T=3.0):
 | PID (ki = 10) | 0,5 N·m | 23,9° | 0,01° |
 
 Ajustar un PID es buscar un equilibrio: más integral elimina el error pero hace que se pase más. Este ajuste se llama **sintonía** y se hace con reglas prácticas, con simulación o probando con cuidado sobre el robot real.
+
+{{< ilustra id="ud04-pid" alt="Cómo llega un motor a la posición pedida. Con ganancia baja llega tarde. Con ganancia demasiado alta se pasa y oscila. Bien ajustado llega pronto y se queda." pie="Naranja: se pasa y oscila. Azul: tarda. Verde: bien ajustado." >}}
 
 > [!TIP]
 > **Ajusta el PID en este orden:** sube P hasta que oscile un poco, añade D para calmarlo y al final un poco de I para quitar el error que queda.

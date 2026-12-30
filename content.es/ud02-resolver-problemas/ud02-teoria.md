@@ -91,6 +91,8 @@ def coste_uniforme(grafo, inicio, fin):
             heapq.heappush(frontera, (g + grafo[n][v]["km"], v, camino + [v]))
 ```
 
+{{< ilustra id="ud02-anchura-profundidad" alt="El mismo árbol recorrido de dos maneras. En anchura se visitan todos los de un nivel antes de bajar: 1, 2, 3, 4, 5, 6, 7. En profundidad se baja hasta el fondo por una rama antes de pasar a la otra." pie="Los números son el orden en que se visita cada nodo." >}}
+
 {{< practicas "2.3" >}}
 
 ## 4. Búsqueda informada: heurísticas y A*
@@ -224,6 +226,8 @@ def hacia_atras(objetivo, hechos, reglas):
 
 Cuando varias reglas se cumplen a la vez hay un **conflicto**, y el motor debe decidir cuál aplicar: por orden, por prioridad, por la más específica o por la más reciente. Los sistemas basados en reglas son **explicables** (la traza dice por qué), fáciles de auditar y de cambiar una regla, pero con cientos de reglas aparecen contradicciones y se vuelven difíciles de mantener.
 
+{{< ilustra id="ud01-reglas" alt="Un sistema basado en reglas tiene tres piezas: los hechos, lo que se sabe del caso; las reglas, del tipo si pasa esto entonces aquello; y el motor, que aplica las reglas a los hechos y saca conclusiones." pie="El motor junta lo que se sabe con las reglas y saca una conclusión." >}}
+
 {{< practicas "2.6" >}}
 
 ## 7. Razonamiento impreciso: lógica difusa
@@ -266,6 +270,8 @@ sim.output["prioridad"]          # 8,33: casi vacía y mucha demanda → priorid
 
 La lógica difusa no trata de la probabilidad de que algo pase: describe **conceptos vagos**. Es muy útil cuando una persona experta sabe explicar con palabras cómo actúa («si está bastante vacía y viene mucha gente, corre») pero no con fórmulas.
 
+{{< ilustra id="ud01-difusa" alt="Tres conjuntos difusos de temperatura: frío, templado y calor, con bordes en pendiente. A 23 grados se es templado en 0,7 y calor en 0,3 a la vez." pie="A 23 grados es bastante templado y un poco caluroso a la vez." >}}
+
 {{< practicas "2.7" >}}
 
 ## 8. Razonamiento con incertidumbre: probabilidad y redes bayesianas
@@ -303,6 +309,8 @@ Al saber que llueve, la probabilidad de que el sensor esté roto baja del 17 % a
 | Trata | Conceptos vagos («bastante llena») | Hechos inciertos («¿está roto?») |
 | Un valor de 0,7 significa | Pertenece en grado 0,7 | Pasa 7 de cada 10 veces |
 | Uso típico | Control y decisión con reglas de experto | Diagnóstico y predicción con evidencias |
+
+{{< ilustra id="ud02-bayesiana" alt="Red bayesiana pequeña. La lluvia y el partido influyen en el atasco, y el atasco influye en que el bus llegue tarde. Cada flecha dice qué influye en qué." pie="Las flechas van de la causa al efecto." >}}
 
 {{< practicas "2.8" >}}
 
