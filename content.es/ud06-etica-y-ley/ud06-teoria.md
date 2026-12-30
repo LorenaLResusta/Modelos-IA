@@ -92,6 +92,8 @@ El calendario se aplica por fases. Entró en vigor el 1 de agosto de 2024; las p
 
 En España supervisa la **Agencia Española de Supervisión de la Inteligencia Artificial** (AESIA), con sede en A Coruña. Para cumplir la ley en cada aplicación hay que: 1) inventariar los sistemas de IA de la organización, 2) clasificar cada uno por riesgo, 3) identificar el papel (proveedor o responsable del despliegue) y 4) aplicar y documentar las obligaciones que correspondan, junto con las del RGPD.
 
+{{< ilustra id="ud03-piramide" alt="Los cuatro niveles del Reglamento europeo. Arriba, riesgo inaceptable, prohibido. Riesgo alto, con requisitos estrictos. Transparencia, hay que avisar de que es una IA. Y riesgo mínimo, sin obligaciones nuevas." pie="Cuanto más daño puede hacer, más obligaciones." >}}
+
 {{< practicas "6.3" >}}
 
 ## 4. Seguridad desde el diseño
@@ -150,6 +152,8 @@ grupos = u.groupby(["nacimiento", "genero", "cp"]).size()
 Con año de nacimiento, género y código postal, 309 de las 6 000 personas son **únicas**: quien sepa esos tres datos de una vecina puede encontrar todos sus viajes. Generalizando el año a décadas y el código postal a sus cuatro primeras cifras quedan 7 únicas; para llegar a *k* = 5 hay que generalizar más o suprimir esos registros.
 
 Para **comprobar** que se cumplen las normas, cada proyecto lleva una lista de verificación que se repasa en cada versión: base legal y finalidad documentadas, datos mínimos, seudonimización, plazo de conservación, evaluación de impacto si procede, clasificación según el Reglamento de IA, pruebas de seguridad, medición de sesgos y persona responsable de la supervisión.
+
+{{< ilustra id="ud06-seudonimo" alt="Seudonimizar: el nombre se cambia por un código, pero alguien guarda la tabla que permite volver atrás, así que sigue siendo un dato personal. Anonimizar: no queda forma de volver a la persona." pie="Si existe la tabla para volver atrás, sigue siendo un dato personal." >}}
 
 {{< practicas "6.5" >}}
 

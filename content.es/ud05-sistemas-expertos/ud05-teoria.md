@@ -42,6 +42,8 @@ Sus partes elementales son:
 
 La **dinámica** de un sistema experto es el ciclo **reconocer y actuar**: el motor busca las reglas cuyas condiciones se cumplen, elige una si hay varias (resolución de conflictos), la dispara, añade su conclusión a la base de hechos y vuelve a empezar, hasta que no hay reglas nuevas que disparar o se alcanza un objetivo.
 
+{{< ilustra id="ud05-experto" alt="Estructura de un sistema experto: la persona usa la interfaz, el motor de inferencia combina la base de hechos con la base de conocimiento, y el módulo de explicación dice por qué." pie="El conocimiento está separado del motor que lo usa." >}}
+
 {{< practicas "5.1" >}}
 
 ## 2. Construir y explicar un sistema experto
@@ -148,6 +150,8 @@ Antes de elegir un controlador hay que fijar el **objetivo** y las **especificac
 
 1. **Objetivo**: cargar la batería del 20 % al 80 % lo antes posible.
 2. **Especificaciones**: la temperatura no debe superar los 42 °C; la corriente no debe cambiar a saltos bruscos; debe funcionar entre 0 °C y 40 °C de ambiente.
+
+{{< ilustra id="ud05-lazo" alt="Lazo cerrado de un termostato. Se compara la temperatura pedida con la medida, el controlador decide, la caldera calienta la habitación y el sensor mide y devuelve el dato al principio." pie="La medida vuelve al principio: por eso el sistema se corrige solo." >}}
 
 En **{{< g "lazo_cerrado" "lazo cerrado" >}}** el controlador mide la temperatura, la compara con lo que se quiere y corrige la corriente.
 

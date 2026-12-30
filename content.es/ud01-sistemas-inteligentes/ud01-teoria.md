@@ -136,6 +136,8 @@ Para recopilar información fiable sobre un campo de aplicación, busca **casos 
 
 Las técnicas de la IA se agrupan en familias. Este curso las recorre todas: este módulo las que **no aprenden de datos** y el de Sistemas de aprendizaje automático las que sí.
 
+{{< ilustra id="ud01-familias" alt="Dos maneras de conseguir el mismo resultado. En la IA simbólica una persona escribe las reglas. En el aprendizaje automático se dan ejemplos y la máquina saca las reglas." pie="Escribir las reglas o sacarlas de los ejemplos." >}}
+
 | Familia | Idea | Cuándo usarla | Unidad |
 |---|---|---|---|
 | **Búsqueda** | Explorar las secuencias de acciones posibles hasta llegar al objetivo | El problema se puede describir con estados y acciones | UD02 |
